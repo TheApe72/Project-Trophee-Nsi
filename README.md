@@ -27,7 +27,6 @@ python src/trophees_nsi/main.py
 
 ## Équipe et répartition
 
-Remplacez « Membre 1/2/3 » par vos prénoms quand le groupe sera défini.
 
 | Responsable | Mission principale |
 |---|---|
