@@ -1,0 +1,11 @@
+[project]
+name = "projet-trophees-nsi"
+version = "0.1.0"
+description = "Projet Python pour les Trophées NSI"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
